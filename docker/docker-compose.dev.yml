@@ -1,0 +1,23 @@
+services:
+
+  postgres-temp:
+    image: postgres:16.6
+    restart: always
+    environment:
+      POSTGRES_USER: devuser
+      POSTGRES_PASSWORD: devpassword
+      POSTGRES_DB: devdb
+    container_name: postgres-temp
+    ports:
+      - "7000:5432"
+    volumes:
+      - ../pgdata:/var/lib/postgresql/data
+
+  redis-temp:
+    container_name: redis-temp
+    image: redis:8
+    restart: always
+    ports:
+      - 15000:6379
+    volumes:
+      - ../redis:/data

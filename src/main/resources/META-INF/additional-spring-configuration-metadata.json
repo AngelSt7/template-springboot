@@ -1,0 +1,22 @@
+{"properties": [
+  {
+    "name": "app.environment",
+    "type": "java.lang.String",
+    "description": "A description for 'app.environment'"
+  },
+  {
+    "name": "app.cors.origins",
+    "type": "java.lang.String",
+    "description": "A description for 'app.cors.origins'"
+  },
+  {
+    "name": "app.cors.origins",
+    "type": "java.lang.String",
+    "description": "A description for 'app.cors.origins'"
+  },
+  {
+    "name": "cookie.name",
+    "type": "java.lang.String",
+    "description": "A description for 'cookie.name'"
+  }
+]}
