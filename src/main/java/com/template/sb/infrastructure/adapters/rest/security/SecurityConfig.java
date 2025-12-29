@@ -10,8 +10,8 @@ import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
 
-import com.template.sb.infrastructure.security.PublicEndpoints;
 import com.template.sb.modules.auth.infrastructure.security.JwtAuthFilter;
+import com.template.sb.shared.security.PublicEndpoints;
 
 import jakarta.servlet.http.HttpServletRequest;
 import lombok.RequiredArgsConstructor;

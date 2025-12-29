@@ -1,4 +1,4 @@
-package com.template.sb.infrastructure.security;
+package com.template.sb.shared.security;
 
 public final class PublicEndpoints {
 

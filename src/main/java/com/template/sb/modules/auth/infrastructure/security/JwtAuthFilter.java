@@ -9,8 +9,8 @@ import org.springframework.security.web.authentication.WebAuthenticationDetailsS
 import org.springframework.stereotype.Service;
 import org.springframework.web.filter.OncePerRequestFilter;
 
-import com.template.sb.infrastructure.security.PublicEndpoints;
 import com.template.sb.modules.auth.infrastructure.web.services.CookieService;
+import com.template.sb.shared.security.PublicEndpoints;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
